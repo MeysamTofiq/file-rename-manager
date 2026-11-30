@@ -51,3 +51,13 @@ Python · Tkinter · pandas · openpyxl
 pip install pandas openpyxl
 python "file rename.py"
 ```
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/file-rename-manager/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/file-rename-manager/releases/latest) — no Python installation required.
